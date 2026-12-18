@@ -1,0 +1,17 @@
+node_modules/
+.next/
+coverage/
+.env
+.env.local
+.env.*
+!.env.example
+*.log
+.data/
+*.tsbuildinfo
+migration-backups/
+outputs/
+drug-import-template-filled.xlsx
+試算表帶入資料.xlsx
+google-apps-script/.clasp.json
+.clasprc.json
+*.zip

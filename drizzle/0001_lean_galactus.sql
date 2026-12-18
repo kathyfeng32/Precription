@@ -1,0 +1,1 @@
+ALTER TABLE "sales" ADD COLUMN "has_prescription" boolean DEFAULT false NOT NULL;
